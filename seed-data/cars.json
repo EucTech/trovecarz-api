@@ -1,0 +1,306 @@
+[
+  {
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2018,
+    "engine": "2.5L 4-Cylinder",
+    "type": "Sedan",
+    "mileage": 68000,
+    "price": 16800000,
+    "description": "Super clean Nigerian-used Toyota Camry Sport 2018. First body, leather interior, reverse camera, thumbstart, alloy wheels. Nothing to fix!",
+    "images": [
+      "https://images.pexels.com/photos/3874337/pexels-photo-3874337.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Silver"
+  },
+  {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2014,
+    "engine": "1.8L",
+    "type": "Sedan",
+    "mileage": 124000,
+    "price": 7200000,
+    "description": "Extremely clean Tokunbo Corolla 2014. Accident-free, original duty, fabric seats, perfect engine & gear.",
+    "images": [
+      "https://images.pexels.com/photos/17519357/pexels-photo-17519357.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Super White"
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLE 450",
+    "year": 2020,
+    "engine": "3.0L V6 Turbo",
+    "type": "SUV",
+    "mileage": 32000,
+    "price": 68500000,
+    "description": "Foreign-used GLE 450 AMG Line. Panoramic roof, 360 camera, Burmester sound, night package, keyless entry.",
+    "images": [
+      "https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Obsidian Black"
+  },
+  {
+    "make": "Honda",
+    "model": "Accord",
+    "year": 2019,
+    "engine": "1.5L Turbo",
+    "type": "Sedan",
+    "mileage": 55000,
+    "price": 15800000,
+    "description": "Clean title 2019 Honda Accord Sport. Red leather, head-up display, wireless charging, very sharp!",
+    "images": [
+      "https://images.pexels.com/photos/2779447/pexels-photo-2779447.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Platinum White"
+  },
+  {
+    "make": "Lexus",
+    "model": "RX 350",
+    "year": 2017,
+    "engine": "3.5L V6",
+    "type": "SUV",
+    "mileage": 89000,
+    "price": 29800000,
+    "description": "Nigerian-used RX 350 full option. Reverse camera, sunroof, power boot, wooden steering.",
+    "images": [
+      "https://images.pexels.com/photos/3972750/pexels-photo-3972750.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Graphite Grey"
+  },
+  {
+    "make": "Toyota",
+    "model": "Highlander Limited",
+    "year": 2019,
+    "engine": "3.5L V6",
+    "type": "SUV",
+    "mileage": 48000,
+    "price": 39800000,
+    "description": "Toks Highlander Limited 2019. 3 rows, panoramic roof, JBL sound, captain seats.",
+    "images": [
+      "https://images.pexels.com/photos/10012842/pexels-photo-10012842.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Midnight Black"
+  },
+  {
+    "make": "BMW",
+    "model": "X3 xDrive30i",
+    "year": 2021,
+    "engine": "2.0L Turbo",
+    "type": "SUV",
+    "mileage": 27000,
+    "price": 48500000,
+    "description": "Foreign-used X3 M Sport package. Head-up display, ambient lighting, wireless CarPlay.",
+    "images": [
+      "https://images.pexels.com/photos/892522/pexels-photo-892522.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Phytonic Blue"
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "C300",
+    "year": 2019,
+    "engine": "2.0L Turbo",
+    "type": "Sedan",
+    "mileage": 46000,
+    "price": 29800000,
+    "description": "C300 AMG Line with red interior. Burmester sound, panoramic roof, very sharp!",
+    "images": [
+      "https://images.pexels.com/photos/215529/pexels-photo-215529.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Polar White"
+  },
+  {
+    "make": "Honda",
+    "model": "CR-V",
+    "year": 2021,
+    "engine": "1.5L Turbo",
+    "type": "SUV",
+    "mileage": 38000,
+    "price": 23800000,
+    "description": "Clean CR-V EX-L 2021. Leather, sunroof, Apple CarPlay, reverse camera.",
+    "images": [
+      "https://images.pexels.com/photos/6894420/pexels-photo-6894420.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Sonic Grey"
+  },
+  {
+    "make": "Toyota",
+    "model": "Sienna",
+    "year": 2018,
+    "engine": "3.5L V6",
+    "type": "Minivan",
+    "mileage": 92000,
+    "price": 21800000,
+    "description": "Family-friendly Sienna XLE. 8 seats, dual power doors, reverse camera, very sound.",
+    "images": [
+      "https://images.pexels.com/photos/28966984/pexels-photo-28966984.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Predawn Grey"
+  },
+  {
+    "make": "Acura",
+    "model": "MDX",
+    "year": 2019,
+    "engine": "3.5L V6",
+    "type": "SUV",
+    "mileage": 61000,
+    "price": 30800000,
+    "description": "Acura MDX Technology package. SH-AWD, 7 seats, clean title, no issues.",
+    "images": [
+      "https://images.pexels.com/photos/18150554/pexels-photo-18150554.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Majestic Black"
+  },
+  {
+    "make": "Toyota",
+    "model": "Land Cruiser Prado",
+    "year": 2018,
+    "engine": "2.8L Diesel",
+    "type": "SUV",
+    "mileage": 78000,
+    "price": 55800000,
+    "description": "Prado TX-L Diesel. 7 seats, sunroof, cool box, leather, extremely rugged.",
+    "images": [
+      "https://images.pexels.com/photos/7716430/pexels-photo-7716430.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "diesel",
+    "color": "Attitude Black"
+  },
+  {
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2020,
+    "engine": "2.0L",
+    "type": "SUV",
+    "mileage": 49000,
+    "price": 18800000,
+    "description": "Clean Tucson 2020. Panoramic roof, blind spot monitor, push start.",
+    "images": [
+      "https://images.pexels.com/photos/11952741/pexels-photo-11952741.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Stellar Silver"
+  },
+  {
+    "make": "Ford",
+    "model": "Edge SEL",
+    "year": 2019,
+    "engine": "2.0L EcoBoost",
+    "type": "SUV",
+    "mileage": 53000,
+    "price": 21800000,
+    "description": "Ford Edge with panoramic roof, leather, reverse camera, very spacious.",
+    "images": [
+      "https://images.pexels.com/photos/1007410/pexels-photo-1007410.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Magnetic Grey"
+  },
+  {
+    "make": "Toyota",
+    "model": "Venza",
+    "year": 2015,
+    "engine": "2.7L V6",
+    "type": "SUV",
+    "mileage": 98000,
+    "price": 14800000,
+    "description": "Clean Nigerian-used Venza. Full option, panoramic roof, reverse camera.",
+    "images": [
+      "https://images.pexels.com/photos/2036544/pexels-photo-2036544.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Blizzard Pearl"
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLC 300",
+    "year": 2020,
+    "engine": "2.0L Turbo",
+    "type": "SUV",
+    "mileage": 41000,
+    "price": 45800000,
+    "description": "GLC 300 4MATIC with AMG package. Night package, ambient lighting, very clean.",
+    "images": [
+      "https://images.pexels.com/photos/446389/pexels-photo-446389.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Selenite Grey"
+  },
+  {
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2022,
+    "engine": "1.5L Turbo",
+    "type": "Sedan",
+    "mileage": 19000,
+    "price": 19800000,
+    "description": "Almost new Civic Touring 2022. Leather, Bose sound, wireless charging.",
+    "images": [
+      "https://images.pexels.com/photos/30773523/pexels-photo-30773523.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Rallye Red"
+  },
+  {
+    "make": "Toyota",
+    "model": "Hilux",
+    "year": 2021,
+    "engine": "2.8L Diesel",
+    "type": "Pickup",
+    "mileage": 52000,
+    "price": 39800000,
+    "description": "Hilux Double Cabin 4x4. Manual, brand new tires, very rugged and reliable.",
+    "images": [
+      "https://images.pexels.com/photos/16850881/pexels-photo-16850881.jpeg"
+    ],
+    "transmission": "manual",
+    "fuelType": "diesel",
+    "color": "Super White"
+  },
+  {
+    "make": "Range Rover",
+    "model": "Sport HSE",
+    "year": 2019,
+    "engine": "3.0L Supercharged V6",
+    "type": "SUV",
+    "mileage": 44000,
+    "price": 68500000,
+    "description": "Range Rover Sport HSE. Meridian sound, 22-inch wheels, full option.",
+    "images": [
+      "https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg"
+    ],
+    "transmission": "automatic",
+    "fuelType": "petrol",
+    "color": "Santorini Black"
+  }
+]
